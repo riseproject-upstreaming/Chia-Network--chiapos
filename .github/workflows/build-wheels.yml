@@ -28,14 +28,6 @@ jobs:
       fail-fast: false
       matrix:
         os:
-          - name: macOS
-            matrix: macos
-            runs-on:
-              arm: macos-15
-              intel: macos-15-intel
-            cibw-archs-macos:
-              arm: arm64
-              intel: x86_64
           - name: Ubuntu
             matrix: ubuntu
             runs-on:
@@ -88,18 +80,6 @@ jobs:
               matrix: windows
               runs-on:
                 intel: windows-latest
-            arch:
-              name: RISC-V
-              matrix: riscv64
-          - os:
-              name: macOS
-              matrix: macos
-              runs-on:
-                arm: macos-15
-                intel: macos-15-intel
-              cibw-archs-macos:
-                arm: arm64
-                intel: x86_64
             arch:
               name: RISC-V
               matrix: riscv64
